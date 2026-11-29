@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{# SPDX-FileCopyrightText: 2026 James Harton
+SPDX-License-Identifier: Apache-2.0 #}
+
+{% block title %}{{ section.title }} | {{ config.title }}{% endblock %}
+{% block description %}{{ section.description }}{% endblock %}
+{% block og_title %}{{ section.title }}{% endblock %}
+{% block og_description %}{{ section.description }}{% endblock %}
+{% block og_url %}{{ section.path }}{% endblock %}
+{% block twitter_title %}{{ section.title }}{% endblock %}
+{% block twitter_description %}{{ section.description }}{% endblock %}
+
+{% block content %}
+<header class="page-masthead brand-panel">
+  <div class="container page-hero-grid">
+    <div><p class="eyebrow">Built by the community</p><h1>Meet the robots.<br><span>They have opinions.</span></h1><p class="page-lead">Some balance. Some follow your lead. Some started life as a conference freebie. Here’s what happens when people put Beam Bots to work.</p><a class="text-link" href="#robots">Find your next rabbit hole <span aria-hidden="true">↓</span></a></div>
+    <div class="community-welcome"><img src="/logo.svg" alt="" width="112" height="137"><p class="eyebrow">In good company</p><p>Real hardware.<br>People making it their own.</p></div>
+  </div>
+</header>
+<section class="section" id="robots" aria-labelledby="robots-title">
+  <div class="container">
+    <div class="section-heading"><div><p class="eyebrow">From their workbenches</p><h2 id="robots-title">Small robots. Big personalities.</h2></div><p>Meet the people behind the builds, see them in action, and find a starting point for your own.</p></div>
+    <div class="robot-grid">
+      {% for robot in section.pages %}
+      <article class="robot-card">
+        <a class="robot-card-image{% if robot.extra.portrait %} robot-card-portrait{% endif %}" href="{{ robot.permalink }}" tabindex="-1" aria-hidden="true"><img src="{{ robot.extra.image }}" alt="" loading="lazy"></a>
+        <div class="robot-card-copy"><p class="robot-media-credit"><a href="{{ robot.extra.credit_url }}">{{ robot.extra.credit }}</a></p><p class="eyebrow">{{ robot.extra.kicker }}</p><h3><a href="{{ robot.permalink }}">{{ robot.title }}</a></h3><p>{{ robot.description }}</p><p class="robot-builder">{{ robot.extra.builders }}</p><a class="text-link" href="{{ robot.permalink }}">Meet this robot <span aria-hidden="true">→</span></a></div>
+      </article>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+<section class="section community-section" aria-labelledby="share-robot-title"><div class="container section-heading"><div><p class="eyebrow">There’s room for another</p><h2 id="share-robot-title">What’s on your workbench?</h2></div><div><p>A first successful movement is worth sharing. Bring a photo or video and tell us what you’re building.</p><a class="btn btn-primary" href="{{ config.extra.discord_url }}">Share your robot on Discord <span aria-hidden="true">↗</span></a></div></div></section>
+{% endblock %}

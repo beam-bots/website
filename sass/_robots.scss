@@ -1,0 +1,48 @@
+/* SPDX-FileCopyrightText: 2026 James Harton
+ * SPDX-License-Identifier: Apache-2.0 */
+
+.robot-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1.5rem; }
+.robot-card { display: flex; flex-direction: column; border: 1px solid var(--border-color); border-radius: 1rem; overflow: hidden; background: var(--bg-secondary); }
+.robot-card-image {
+  display: block;
+  background: #35124f;
+  img { width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+}
+.robot-card-portrait img { object-fit: contain; }
+.robot-card-copy {
+  display: flex; flex: 1; flex-direction: column; padding: 1.5rem;
+  h3 { font-size: 1.65rem; }
+  h3 a { color: var(--text-primary); &:hover { color: var(--accent-primary); text-decoration: underline; } }
+  .eyebrow { margin-bottom: 0.75rem; }
+  .text-link { margin-top: auto; padding-top: 1rem; }
+}
+.robot-builder { font-size: 0.85rem; color: var(--text-muted); }
+.robot-facts {
+  dl { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; padding: 2rem 0; border-bottom: 1px solid var(--border-color); }
+  dt { font: 0.75rem/1.5 $font-mono; text-transform: uppercase; letter-spacing: 0.08em; color: var(--accent-primary); margin-bottom: 0.5rem; }
+  dd { font-size: 1.1rem; }
+}
+.robot-detail { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: 4rem; padding-top: 3rem; padding-bottom: 4rem; align-items: start; }
+.robot-media {
+  position: sticky; top: 2rem;
+  img, video { width: 100%; max-height: 70vh; object-fit: contain; background: #35124f; border-radius: 0.75rem; }
+  figcaption { font-size: 0.8rem; color: var(--text-muted); padding-top: 0.75rem; a { text-decoration: underline; text-underline-offset: 0.2em; } }
+}
+.robot-media-portrait { max-width: 340px; justify-self: center; }
+@media (max-width: 1024px) {
+  .robot-grid { gap: 1rem; }
+  .robot-card-copy { padding: 1.25rem; }
+  .robot-detail { gap: 2rem; }
+}
+@media (max-width: 800px) {
+  .robot-grid, .robot-detail { grid-template-columns: 1fr; }
+  .robot-media { position: static; }
+  .robot-card-image img { aspect-ratio: 16 / 9; }
+}
+@media (max-width: 540px) {
+  .robot-facts dl { grid-template-columns: 1fr; gap: 1.5rem; }
+}
+
+.showcase-link { margin-top: 2rem; }
+
+.robot-media-credit { font-size: 0.75rem; color: var(--text-muted); a { color: inherit; text-decoration: underline; text-underline-offset: 0.2em; } }

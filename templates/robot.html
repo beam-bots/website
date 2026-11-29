@@ -1,0 +1,21 @@
+{% extends "page.html" %}
+{# SPDX-FileCopyrightText: 2026 James Harton
+SPDX-License-Identifier: Apache-2.0 #}
+
+{% block og_url %}{{ page.path }}{% endblock %}
+{% block content %}
+<article>
+  <header class="page-masthead brand-panel"><div class="container"><a class="text-link article-back" href="/robots/">← Meet the robots</a><p class="eyebrow">{{ page.extra.kicker }}</p><h1>{{ page.title }}</h1><p class="page-lead">{{ page.description }}</p><p class="robot-builder">{{ page.extra.builders }}</p></div></header>
+  <div class="container robot-facts"><dl><div><dt>The hardware</dt><dd>{{ page.extra.hardware }}</dd></div><div><dt>Beam Bots’ part</dt><dd>{{ page.extra.role }}</dd></div></dl></div>
+  <div class="container robot-detail">
+    <figure class="robot-media{% if page.extra.portrait %} robot-media-portrait{% endif %}">
+      {% if page.extra.video %}
+      <video controls playsinline preload="none" poster="{{ page.extra.image }}" aria-label="{{ page.title }} demonstration" aria-describedby="robot-media-credit"><source src="{{ page.extra.video }}" type="video/mp4"><a href="{{ page.extra.video }}">Download the demonstration</a></video>
+      {% else %}<img src="{{ page.extra.image }}" alt="{{ page.extra.image_alt }}">{% endif %}
+      <figcaption id="robot-media-credit"><a href="{{ page.extra.credit_url }}">{{ page.extra.credit }}</a></figcaption>
+    </figure>
+    <div class="page-content guide-content">{{ page.content | safe }}</div>
+  </div>
+</article>
+<section class="section article-more" aria-labelledby="other-robots-title"><div class="container"><div class="section-heading"><h2 id="other-robots-title">Meet the neighbours.</h2><a class="text-link" href="/robots/">All robots <span aria-hidden="true">→</span></a></div><div class="article-more-grid">{% set robots = get_section(path="robots/_index.md") %}{% for robot in robots.pages %}{% if robot.permalink != page.permalink %}<article class="journal-card"><div class="journal-card-copy"><p class="eyebrow">{{ robot.extra.kicker }}</p><h3><a href="{{ robot.permalink }}">{{ robot.title }}</a></h3><p>{{ robot.description }}</p></div></article>{% endif %}{% endfor %}</div></div></section>
+{% endblock %}
