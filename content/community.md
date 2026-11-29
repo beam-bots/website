@@ -1,4 +1,5 @@
 +++
+template = "community.html"
 title = "Community"
 description = "Get Beam Bots, ask questions, report bugs, request features, and contribute"
 +++

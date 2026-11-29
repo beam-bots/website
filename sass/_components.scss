@@ -155,7 +155,7 @@ a[aria-current="page"] {
   font-size: clamp(2.8rem, 4.4vw, 4rem);
   line-height: 1.05;
   letter-spacing: -0.045em;
-  max-width: 10ch;
+  max-width: 14ch;
   margin-bottom: 1.5rem;
 }
 .hero-subtitle {
@@ -376,8 +376,109 @@ h3 {
 .recent-post-card .blog-excerpt {
   font-size: 0.9rem;
 }
-.community-section {
-  background: var(--bg-secondary);
+// Brand surfaces retain their purple palette in either system colour scheme.
+.hero,
+.community-section,
+.brand-panel {
+  --text-primary: #ffffff;
+  --text-secondary: #eee0ff;
+  --text-muted: #e0c7f5;
+  --accent-primary: #89ffff;
+  --accent-secondary: #ffffff;
+  --button-bg: #89ffff;
+  --button-hover: #bbffff;
+  --border-color: #a574c5;
+  color: var(--text-primary);
+  background: #542080;
+  .btn-primary {
+    color: #2c133d;
+  }
+}
+.hero {
+  background: radial-gradient(ellipse at top right, #7933ad 0%, #542080 60%);
+}
+.hero h1 span {
+  color: #e3c3ff;
+}
+.hero-demo {
+  position: relative;
+  width: 100%;
+  max-width: 360px;
+  justify-self: center;
+}
+.hero-video-frame {
+  overflow: hidden;
+  border: 2px solid #bc83ec;
+  border-radius: 1.25rem;
+  background: #2c133d;
+  box-shadow: 12px 12px 0 #35124f;
+}
+.hero-demo video {
+  display: block;
+  width: 100%;
+  aspect-ratio: 406 / 720;
+  max-height: 430px;
+  object-fit: contain;
+}
+.hero-demo figcaption {
+  padding: 1.5rem 0 0;
+}
+.hero-demo figcaption strong,
+.hero-demo figcaption > span {
+  display: block;
+}
+.hero-demo figcaption > span:last-child {
+  margin-top: 0.35rem;
+  font-size: 0.85rem;
+  color: var(--text-secondary);
+}
+.hero-demo .eyebrow {
+  margin-bottom: 0.4rem;
+}
+.robot-sticker {
+  position: absolute;
+  z-index: 1;
+  top: -1.75rem;
+  right: -1.5rem;
+  pointer-events: none;
+  transform: rotate(10deg);
+  transition: transform 200ms ease;
+}
+.robot-sticker img {
+  display: block;
+  margin: 0 auto;
+  filter: drop-shadow(0 3px 0 #2c133d);
+}
+.robot-sticker span {
+  display: block;
+  background: #89ffff;
+  color: #2c133d;
+  padding: 0.2rem 0.6rem;
+  border-radius: 1rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+.hero-demo:hover .robot-sticker,
+.hero-demo:focus-within .robot-sticker {
+  transform: rotate(-8deg) translateY(-4px);
+}
+.definition-grid .architecture {
+  margin-top: 2rem;
+}
+@media (max-width: 540px) {
+  .hero-demo {
+    max-width: 300px;
+    padding: 0 0.5rem;
+  }
+  .robot-sticker {
+    right: -0.25rem;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .hero-demo:hover .robot-sticker,
+  .hero-demo:focus-within .robot-sticker {
+    transform: rotate(10deg);
+  }
 }
 .supporters-intro {
   margin-top: 1rem;

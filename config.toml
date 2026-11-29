@@ -4,7 +4,7 @@
 
 base_url = "https://beambots.dev"
 title = "Beam Bots"
-description = "An Elixir framework for resilient robot systems. Model robot topology, supervise hardware components, and coordinate sensing and motion."
+description = "Make robots. Give them supervision. Build things that wave, wobble and balance with Beam Bots, the Elixir robotics framework built on the BEAM."
 compile_sass = true
 build_search_index = true
 generate_feeds = true

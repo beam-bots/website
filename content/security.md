@@ -1,4 +1,5 @@
 +++
+template = "security.html"
 title = "Security Policy"
 description = "How to report security vulnerabilities in Beam Bots projects"
 +++

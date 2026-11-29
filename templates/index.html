@@ -5,14 +5,33 @@
   <div class="container hero-grid">
     <div class="hero-copy">
       <p class="eyebrow">Elixir / OTP / Robotics</p>
-      <h1>Resilience, built into your robot.</h1>
-      <p class="hero-subtitle">An Elixir framework for resilient robot systems. Model robot topology, supervise hardware components, and coordinate sensing and motion.</p>
+      <h1>Make robots.<br><span>Give them supervision.</span></h1>
+      <p class="hero-subtitle">Build things that wave, wobble, balance and occasionally surprise you—with Elixir and the BEAM keeping the software organised.</p>
       <div class="hero-actions">
         <a href="{{ config.extra.docs_url }}/01-first-robot.html" class="btn btn-primary">Build your first robot <span aria-hidden="true">↗</span></a>
         <a href="{{ config.extra.github_url }}" class="text-link">Explore the source <span aria-hidden="true">↗</span></a>
       </div>
       <p class="hero-note">Open source · Apache 2.0 · Built on the BEAM</p>
     </div>
+    <figure class="hero-demo">
+      <div class="robot-sticker" aria-hidden="true"><img src="/logo.svg" alt="" width="72" height="88"><span>One of us!</span></div>
+      <div class="hero-video-frame">
+        <video controls playsinline preload="none" poster="/balance-face-poster.jpg" aria-label="Balance bot with an expressive face" aria-describedby="hero-demo-caption"><source src="/balance-bot-faces-lars.mp4" type="video/mp4"><a href="/balance-bot-faces-lars.mp4">Download the balance bot video</a></video>
+      </div>
+      <figcaption id="hero-demo-caption"><span class="eyebrow">Meet the locals</span><strong>A little balance. A lot of personality.</strong><span>Lars Wikman’s balance bot. Press play to meet it.</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section definition-section" aria-labelledby="definition-title">
+  <div class="container definition-grid">
+    <div>
+      <p class="eyebrow">Start with a little Elixir</p>
+      <h2 id="definition-title">Every robot starts<br> with an idea.</h2>
+      <p class="section-subtitle">Define links, joints and motion limits in ordinary Elixir. Beam Bots turns that description into a robot model and a supervision hierarchy.</p>
+      <p>Keep geometry, units and constraints together. Add sensors and actuators where they belong in the topology.</p>
+      <a class="text-link" href="{{ config.extra.docs_url }}/01-first-robot.html">Walk through the definition <span aria-hidden="true">→</span></a>
+      <p class="prerequisites">The first tutorial needs Elixir 1.19+ and Beam Bots. Start with a robot definition; connect hardware when you’re ready.</p>
     <figure class="architecture">
       <div class="figure-heading"><span>Framework / Overview</span><span>Illustrative topology</span></div>
       <svg class="topology" viewBox="0 0 520 350" role="img" aria-labelledby="topology-title topology-desc">
@@ -44,18 +63,6 @@
       </ul>
       <figcaption><strong>Physical structure. Supervised processes.</strong><span>Links and joints organise the robot. OTP supervisors organise the work.</span></figcaption>
     </figure>
-  </div>
-</section>
-
-<section class="section definition-section" aria-labelledby="definition-title">
-  <div class="container definition-grid">
-    <div>
-      <p class="eyebrow">01 / Describe</p>
-      <h2 id="definition-title">The structure is<br> the starting point.</h2>
-      <p class="section-subtitle">Define links, joints and motion limits in ordinary Elixir. Beam Bots turns that description into a robot model and a supervision hierarchy.</p>
-      <p>Keep geometry, units and constraints together. Add sensors and actuators where they belong in the topology.</p>
-      <a class="text-link" href="{{ config.extra.docs_url }}/01-first-robot.html">Walk through the definition <span aria-hidden="true">→</span></a>
-      <p class="prerequisites">The first tutorial needs Elixir 1.19+ and Beam Bots. Start with a robot definition; connect hardware when you’re ready.</p>
     </div>
     <div class="code-example">
       <div class="figure-heading"><span>robot.ex</span><span>Topology example</span></div>
@@ -67,26 +74,26 @@
 
 <section class="section" aria-labelledby="capabilities-title">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow">Designed around the system</p><h2 id="capabilities-title">From definition to operation.</h2></div><p>Robotics brings concurrency, partial failure and changing state. The BEAM gives those problems a shared foundation.</p></div>
+    <div class="section-heading"><div><p class="eyebrow">A few useful superpowers</p><h2 id="capabilities-title">Give your robot a helping hand.</h2></div><p>Robotics brings concurrency, partial failure and changing state. The BEAM gives those problems a shared foundation.</p></div>
     <div class="capability-grid">
-      <article class="capability"><p class="eyebrow">02 / Connect</p><h3>Hardware, behind a common interface.</h3><p>Wire sensors, actuators and controllers into your robot. Use existing drivers or implement the same behaviours for your hardware.</p><a class="text-link" href="https://hex.pm/packages/bb/dependents">Browse packages on Hex <span aria-hidden="true">↗</span></a></article>
-      <article class="capability"><p class="eyebrow">03 / Supervise</p><h3>Give failures a boundary.</h3><p>Supervision follows the robot’s topology. Components run in separate processes, with OTP supervision to isolate failures and manage restarts.</p><a class="text-link" href="{{ config.extra.docs_url }}/supervision-architecture.html">Explore the architecture <span aria-hidden="true">↗</span></a></article>
-      <article class="capability"><p class="eyebrow">04 / Operate</p><h3>Observe, coordinate, adjust.</h3><p>Subscribe to sensor messages, solve motion with pluggable kinematics, and inspect your robot through Livebook or LiveView.</p><a class="text-link" href="{{ config.extra.docs_url }}">Read the guides <span aria-hidden="true">↗</span></a></article>
+      <article class="capability"><p class="eyebrow">Connect</p><h3>Hardware, behind a common interface.</h3><p>Wire sensors, actuators and controllers into your robot. Use existing drivers or implement the same behaviours for your hardware.</p><a class="text-link" href="https://hex.pm/packages/bb/dependents">Browse packages on Hex <span aria-hidden="true">↗</span></a></article>
+      <article class="capability"><p class="eyebrow">Supervise</p><h3>Give failures a boundary.</h3><p>Supervision follows the robot’s topology. Components run in separate processes, with OTP supervision to isolate failures and manage restarts.</p><a class="text-link" href="{{ config.extra.docs_url }}/supervision-architecture.html">Explore the architecture <span aria-hidden="true">↗</span></a></article>
+      <article class="capability"><p class="eyebrow">Operate</p><h3>Observe, coordinate, adjust.</h3><p>Subscribe to sensor messages, solve motion with pluggable kinematics, and inspect your robot through Livebook or LiveView.</p><a class="text-link" href="{{ config.extra.docs_url }}">Read the guides <span aria-hidden="true">↗</span></a></article>
     </div>
   </div>
 </section>
 
 <section class="section section-alt" aria-labelledby="workbench-title">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow">From the workbench</p><h2 id="workbench-title">The framework, in motion.</h2></div><p>Small platforms make useful test beds. These community builds demonstrate control and coordination on real hardware.</p></div>
+    <div class="section-heading"><div><p class="eyebrow">From the workbench</p><h2 id="workbench-title">Things we’ve persuaded to move.</h2></div><p>Robot arms, balance bots, and the occasional questionable idea. Here’s what people are building with Beam Bots.</p></div>
     <div class="demonstrations">
       <figure>
         <video controls playsinline preload="none" poster="/teleoperation-poster.jpg" aria-label="SO-101 teleoperation demonstration" aria-describedby="teleoperation-caption"><source src="/so101-teleop-damir.mp4" type="video/mp4"><a href="/so101-teleop-damir.mp4">Download the teleoperation video</a></video>
-        <figcaption id="teleoperation-caption"><span class="eyebrow">Teleoperation</span><h3>Motion, from one arm to another.</h3><p>Two SO-101 arms running teleoperation on Beam Bots. Demonstration by Damir Batinović.</p><a class="text-link" href="{{ get_url(path='@/blog/progress-2026-08-02.md') }}">Read the development notes <span aria-hidden="true">→</span></a></figcaption>
+        <figcaption id="teleoperation-caption"><span class="eyebrow">Teleoperation</span><h3>Monkey see. Robot do.</h3><p>Two SO-101 arms running teleoperation on Beam Bots. Demonstration by Damir Batinović.</p><a class="text-link" href="{{ get_url(path='@/blog/progress-2026-08-02.md') }}">Read the development notes <span aria-hidden="true">→</span></a></figcaption>
       </figure>
       <figure>
         <video controls playsinline preload="none" poster="/balance-poster.jpg" aria-label="Balance bot remote control demonstration" aria-describedby="balance-caption"><source src="/balance-bot-badge-remote-gus.mp4" type="video/mp4"><a href="/balance-bot-badge-remote-gus.mp4">Download the balance bot video</a></video>
-        <figcaption id="balance-caption"><span class="eyebrow">Feedback &amp; control</span><h3>Keeping balance. Taking direction.</h3><p>An NSK Balance Bot driven from a Goatmire badge running AtomVM. Demonstration by Gus Workman.</p><a class="text-link" href="{{ get_url(path='@/blog/progress-2026-10-12.md') }}">Read the build story <span aria-hidden="true">→</span></a></figcaption>
+        <figcaption id="balance-caption"><span class="eyebrow">Feedback &amp; control</span><h3>Look, no hands. Okay, one remote.</h3><p>An NSK Balance Bot driven from a Goatmire badge running AtomVM. Demonstration by Gus Workman.</p><a class="text-link" href="{{ get_url(path='@/blog/progress-2026-10-12.md') }}">Read the build story <span aria-hidden="true">→</span></a></figcaption>
       </figure>
     </div>
   </div>
@@ -96,7 +103,7 @@
 {% if blog.pages %}
 <section class="section" aria-labelledby="updates-title">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow">Development journal</p><h2 id="updates-title">Built in the open.</h2></div><a class="text-link" href="/blog/">All updates <span aria-hidden="true">→</span></a></div>
+    <div class="section-heading"><div><p class="eyebrow">Notes from the workbench</p><h2 id="updates-title">Built in the open.</h2></div><a class="text-link" href="/blog/">All updates <span aria-hidden="true">→</span></a></div>
     <div class="recent-posts-grid">
       {% for page in blog.pages[:3] %}
       <article class="recent-post-card">
@@ -112,7 +119,7 @@
 
 <section class="section community-section" aria-labelledby="community-title">
   <div class="container">
-    <div class="section-heading"><div><p class="eyebrow">An open-source project</p><h2 id="community-title">Bring your hardware.<br> Share what you learn.</h2></div><div><p>Beam Bots is early and actively evolving. Help shape it with a driver, a bug report, better documentation, or your next build.</p><div class="hero-actions"><a class="btn btn-primary" href="/community/">Get involved <span aria-hidden="true">→</span></a><a class="text-link" href="{{ config.extra.discord_url }}">Talk on Discord <span aria-hidden="true">↗</span></a></div></div></div>
+    <div class="section-heading"><div><p class="eyebrow">An open-source project</p><h2 id="community-title">Bring your hardware.<br> And your “what if?”</h2></div><div><p>Got a spare servo, a half-built robot, or an idea that won’t leave you alone? Come build with us. Drivers, bug reports, questions and tales from the workbench are all welcome.</p><div class="hero-actions"><a class="btn btn-primary" href="/community/">Get involved <span aria-hidden="true">→</span></a><a class="text-link" href="{{ config.extra.discord_url }}">Talk on Discord <span aria-hidden="true">↗</span></a></div></div></div>
 
   </div>
 </section>

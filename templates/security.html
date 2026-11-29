@@ -1,0 +1,27 @@
+{% extends "page.html" %}
+{#
+SPDX-FileCopyrightText: 2026 James Harton
+
+SPDX-License-Identifier: Apache-2.0
+#}
+
+{% block page_header %}
+<header class="page-masthead brand-panel">
+  <div class="container page-hero-grid security-hero-grid">
+    <div>
+      <p class="eyebrow">Responsible disclosure</p>
+      <h1>Security is<br><span>a shared responsibility.</span></h1>
+      <p class="page-lead">Found a vulnerability in a Beam Bots project? Help us address it by reporting it privately.</p>
+      <a class="text-link" href="#reporting-a-vulnerability">Read the reporting process <span aria-hidden="true">↓</span></a>
+    </div>
+    <aside class="security-report" aria-labelledby="private-report-title">
+      <p class="eyebrow">Keep the details private</p>
+      <h2 id="private-report-title">Report a vulnerability</h2>
+      <p>Use the affected repository’s GitHub Security Advisories. Please don’t open a public issue.</p>
+      <a class="btn btn-primary" href="https://github.com/beam-bots/bb/security/advisories/new">Report in the core framework <span aria-hidden="true">↗</span></a>
+      <a class="text-link" href="https://github.com/beam-bots/.github/security/advisories/new">Report an organisation-wide issue <span aria-hidden="true">↗</span></a>
+      <p class="security-report-note">For a satellite package, use its own repository’s Security tab.</p>
+    </aside>
+  </div>
+</header>
+{% endblock %}
