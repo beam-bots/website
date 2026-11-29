@@ -1,0 +1,23 @@
+{% extends "page.html" %}
+{# SPDX-FileCopyrightText: 2026 James Harton
+SPDX-License-Identifier: Apache-2.0 #}
+
+{% block og_url %}{{ page.path }}{% endblock %}
+{% block page_header %}
+<header class="page-masthead brand-panel">
+  <div class="container page-hero-grid">
+    <div><p class="eyebrow">Your first Beam Bots project</p><h1>Start small.<br><span>Make something move.</span></h1><p class="page-lead">A robot on your desk is optional. Curiosity is a good start. Pick the route that fits what you have.</p><a class="btn btn-primary" href="#no-hardware-yet">Try it without hardware <span aria-hidden="true">↓</span></a></div>
+    <div class="community-welcome"><img src="/logo.svg" alt="" width="112" height="137"><p class="eyebrow">No shopping list required</p><p>Your first robot can<br>live on your laptop.</p></div>
+  </div>
+</header>
+{% endblock %}
+
+{% block page_routes %}
+<nav class="page-routes" aria-label="Choose your starting point">
+  <div class="container page-route-grid">
+    <a class="page-route" href="#no-hardware-yet"><span class="eyebrow">Just exploring</span><strong>No hardware yet <span aria-hidden="true">↓</span></strong><span>Learn the model or try an arm in simulation.</span></a>
+    <a class="page-route" href="#i-have-a-supported-robot"><span class="eyebrow">Ready on the bench</span><strong>I have a supported robot <span aria-hidden="true">↓</span></strong><span>Find the setup guide for your SO-101 or NSK Balance Bot.</span></a>
+    <a class="page-route" href="#i-m-bringing-my-own-hardware"><span class="eyebrow">Something of your own</span><strong>I’m bringing my own hardware <span aria-hidden="true">↓</span></strong><span>Start with one component and build from there.</span></a>
+  </div>
+</nav>
+{% endblock %}

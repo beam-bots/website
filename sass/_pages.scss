@@ -103,3 +103,9 @@
   .security-report .btn { gap: 0.5rem; }
   .guide-content .install-box { padding: 1rem 0.75rem; code { font-size: 0.9rem; } }
 }
+
+// Keep the expanded navigation comfortable on tablets.
+@media (max-width: 1024px) {
+  .desktop-nav { display: none; }
+  .mobile-menu { display: block; }
+}

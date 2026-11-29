@@ -41,6 +41,7 @@
     <div class="container nav-inner">
       <a href="/" class="nav-logo"><img src="/logo.svg" alt="" width="36" height="36"><span>Beam Bots</span></a>
       <nav class="desktop-nav" aria-label="Main navigation">
+        <a href="/start/"{% if nav_path == '/start/' %} aria-current="page"{% endif %}>Start here</a>
         <a href="{{ config.extra.docs_url }}">Docs <span aria-hidden="true">↗</span></a>
         <a href="https://hex.pm/packages/bb/dependents">Packages on Hex <span aria-hidden="true">↗</span></a>
         <a href="/robots/"{% if '/robots/' in nav_path %} aria-current="page"{% endif %}>Robots</a>
@@ -51,6 +52,7 @@
       <details class="mobile-menu">
         <summary>Menu <span aria-hidden="true">+</span></summary>
         <nav aria-label="Mobile navigation">
+          <a href="/start/"{% if nav_path == '/start/' %} aria-current="page"{% endif %}>Start here</a>
           <a href="{{ config.extra.docs_url }}">Docs ↗</a>
           <a href="https://hex.pm/packages/bb/dependents">Packages on Hex ↗</a>
           <a href="/robots/"{% if '/robots/' in nav_path %} aria-current="page"{% endif %}>Robots</a>
@@ -71,6 +73,7 @@
       <div class="footer-links">
         <a href="{{ config.extra.github_url }}">GitHub</a>
         <a href="{{ config.extra.hex_url }}">Hex.pm</a>
+        <a href="/start/">Start here</a>
         <a href="{{ config.extra.docs_url }}">Documentation</a>
         <a href="/robots/">Meet the robots</a>
         <a href="/community/">Community</a>

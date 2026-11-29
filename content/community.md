@@ -21,8 +21,8 @@ which adds the dependency and sets up the initial configuration for you:
 - **Documentation:** [hexdocs.pm/bb](https://hexdocs.pm/bb)
 - **Source:** [github.com/beam-bots](https://github.com/beam-bots)
 
-New to the framework? Work through [Your First Robot](https://hexdocs.pm/bb/01-first-robot.html)
-on HexDocs.
+New to the framework? [Choose your starting point](@/start.md), whether you’re
+exploring without hardware, setting up a supported robot, or building your own.
 
 The wider ecosystem (servo drivers, IK solvers, sensors, visualisation, and more) is
 published on Hex as [packages that build on bb](https://hex.pm/packages/bb/dependents).

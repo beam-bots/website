@@ -43,6 +43,7 @@ Erlang distribution: a handheld BEAM sending drive requests to another BEAM on w
 
 ## Explore the build
 
+- [Get an NSK Balance Bot from Protolux Electronics](https://protolux.io/store/nsk-balance-bot)
 - [Board support and source: bb_nsk](https://github.com/beam-bots/bb_nsk)
 - [Setup and package documentation](https://hexdocs.pm/bb_nsk/)
 - [Gus’s community firmware: goatbot](https://github.com/gworkman/goatbot)
